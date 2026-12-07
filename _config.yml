@@ -37,3 +37,4 @@ exclude:
   - README.md
   - LICENSE
 
+other_framework_domain: "https://seychelles-sdg.github.io/ABAS-Site/"
