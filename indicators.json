@@ -158,14 +158,6 @@
           "status": "notstarted"
         },
         {
-          "id": "2-2-4",
-          "title": "Prevalence of minimum dietary diversity, by population group (children aged 6 to 23.9 months and non-pregnant women aged 15 to 49 years)",
-          "description": "",
-          "keywords": "",
-          "href": "/Site/2-2-4/",
-          "status": "notstarted"
-        },
-        {
           "id": "2-3-1",
           "title": "Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size",
           "description": "",
@@ -951,7 +943,7 @@
         },
         {
           "id": "8-9-2",
-          "title": "Employed persons in the tourism industries",
+          "title": "Proportion of jobs in sustainable tourism industries out of total tourism jobs",
           "description": "",
           "keywords": "",
           "href": "/Site/8-9-2/",
@@ -1279,7 +1271,7 @@
         },
         {
           "id": "11-5-3",
-          "title": "(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters",
+          "title": "global_indicators.11-5-3-title",
           "description": "",
           "keywords": "",
           "href": "/Site/11-5-3/",
@@ -1339,14 +1331,6 @@
           "description": "",
           "keywords": "",
           "href": "/Site/11-b-2/",
-          "status": "notstarted"
-        },
-        {
-          "id": "11-c-1",
-          "title": "Total official development assistance and other official flows in support of urban infrastructure or urban infrastructure projects, by sector",
-          "description": "",
-          "keywords": "",
-          "href": "/Site/11-c-1/",
           "status": "notstarted"
         }]
     }
